@@ -30,7 +30,9 @@ LICENSE_HASH_PEPPER="your-prod-pepper" \
 Want the complete plug-and-play Cloudflare Worker API (Gumroad Ping webhook + verify API, Polar.sh Standard Webhooks, atomic seat caps, `/api/license/deactivate`, zero-PII ops admin endpoint, interactive sandbox UI, and Vitest test suite)?
 
 - **Live interactive D1 sandbox:** [https://zerorail-demo.cojenapps.workers.dev](https://zerorail-demo.cojenapps.workers.dev)
-- **ZeroRail Edge Pro (`$29` Solo / `$49` Team-Agency, 35% off with `MIGRATE27`):** linked on the live sandbox page.
+- **Free `$0+` Migration Pack (Gumroad):** [https://cojen.gumroad.com/l/wantwb](https://cojen.gumroad.com/l/wantwb)
+- **ZeroRail Edge Solo (`$29` once · `MIGRATE27` = `$18.85`):** [https://cojen.gumroad.com/l/qiesnh/MIGRATE27](https://cojen.gumroad.com/l/qiesnh/MIGRATE27)
+- **ZeroRail Edge Team / Agency (`$49` once · `MIGRATE27` = `$31.85`):** [https://cojen.gumroad.com/l/cqygz/MIGRATE27](https://cojen.gumroad.com/l/cqygz/MIGRATE27)
 
 ## License
 
