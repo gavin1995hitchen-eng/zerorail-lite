@@ -1,0 +1,4 @@
+order_id,product_id,product_name,customer_email,license_key,status,activation_limit,price_cents
+LS-1001,prod_101,Indie App Pro,alice@example.com,EXAMPLE-AAAA-1111-BBBB-2222,active,3,2900
+LS-1002,prod_102,Indie App Team,bob@example.com,EXAMPLE-CCCC-3333-DDDD-4444,active,10,4900
+LS-1003,prod_101,Indie App Pro,carol@example.com,EXAMPLE-EEEE-5555-FFFF-6666,disabled,3,2900

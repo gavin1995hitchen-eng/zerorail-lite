@@ -1,0 +1,37 @@
+# zerorail-lite
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-3776AB.svg)
+![Dependencies: Zero](https://img.shields.io/badge/dependencies-zero-047857.svg)
+
+Free, zero-dependency MIT building blocks for migrating off **Lemon Squeezy** (shutting down **March 31, 2027**) to **Cloudflare Workers + D1 + Gumroad or Polar.sh** without Stripe.
+
+## What's included (MIT)
+
+- `crypto.ts` — Pure Web Crypto helpers (`verifyStandardWebhook`, `signStandardWebhook`, `hashLicenseKey`, `signGraceLease`, `verifyGraceLease`, `constantTimeEqual`). Works in Cloudflare Workers, Deno, Bun, Node 20+, and browsers.
+- `migrations/0001_init.sql` — Cloudflare D1 (SQLite) schema for idempotent webhooks, monotonic order states, pepper-hashed license keys, atomic seat activations, and zero-PII daily visit counts.
+- `scripts/import_lemonsqueezy.py` — Zero-dep Python 3.10+ script converting Lemon Squeezy license export CSVs into pepper-hashed D1 SQL (**raw license keys are never written to SQL**).
+- `fixtures/sample_lemonsqueezy_licenses.csv` — Fictional `@example.com` sample export for testing.
+- `MIGRATING_FROM_LEMON_SQUEEZY.md` — Practical cutover checklist ahead of March 31, 2027.
+
+## Quick start
+
+```bash
+# Test the Lemon Squeezy -> D1 SQL migrator with synthetic fixtures
+python3 scripts/import_lemonsqueezy.py --dry-run --out ./demo-migration.sql
+
+# Run with your real export + production pepper
+LICENSE_HASH_PEPPER="your-prod-pepper" \
+  python3 scripts/import_lemonsqueezy.py --input ./ls_licenses.csv --out ./migration.sql
+```
+
+## Full Starter Kit & Live Sandbox
+
+Want the complete plug-and-play Cloudflare Worker API (Gumroad Ping webhook + verify API, Polar.sh Standard Webhooks, atomic seat caps, `/api/license/deactivate`, zero-PII ops admin endpoint, interactive sandbox UI, and Vitest test suite)?
+
+- **Live interactive D1 sandbox:** [https://zerorail-demo.cojenapps.workers.dev](https://zerorail-demo.cojenapps.workers.dev)
+- **ZeroRail Edge Pro (`$29` Solo / `$49` Team-Agency, 35% off with `MIGRATE27`):** linked on the live sandbox page.
+
+## License
+
+[MIT](LICENSE)
