@@ -3,6 +3,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 ![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-3776AB.svg)
 ![Dependencies: Zero](https://img.shields.io/badge/dependencies-zero-047857.svg)
+[![NoLogin Verified](https://nologin.tools/badges/flat.svg)](https://nologin.tools/tool/zerorail-demo-cojenapps-workers-dev "Verified by NoLoginTools.org")
 
 Free, zero-dependency MIT building blocks for migrating off **Lemon Squeezy** (shutting down **March 31, 2027**) to **Cloudflare Workers + D1 + Gumroad or Polar.sh** without Stripe.
 
