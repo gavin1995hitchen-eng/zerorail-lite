@@ -43,6 +43,7 @@ Want the complete plug-and-play Cloudflare Worker API (Gumroad Ping webhook + ve
 - **SDK & ES256 Offline Verification Docs:** [https://zerorail-demo.cojenapps.workers.dev/docs/sdk-integration.html](https://zerorail-demo.cojenapps.workers.dev/docs/sdk-integration.html)
 - **Lemon Squeezy Migration Guide:** [https://zerorail-demo.cojenapps.workers.dev/solutions/lemon-squeezy-migration.html](https://zerorail-demo.cojenapps.workers.dev/solutions/lemon-squeezy-migration.html)
 - **Keygen.sh Alternative on Cloudflare D1:** [https://zerorail-demo.cojenapps.workers.dev/guides/keygen-sh-alternative-cloudflare-d1.html](https://zerorail-demo.cojenapps.workers.dev/guides/keygen-sh-alternative-cloudflare-d1.html)
+- **Gumroad Ping vs Polar.sh Standard Webhooks on D1:** [https://zerorail-demo.cojenapps.workers.dev/guides/gumroad-ping-vs-polar-webhooks-d1.html](https://zerorail-demo.cojenapps.workers.dev/guides/gumroad-ping-vs-polar-webhooks-d1.html)
 - **Live interactive D1 sandbox:** [https://zerorail-demo.cojenapps.workers.dev](https://zerorail-demo.cojenapps.workers.dev)
 - **Free `$0+` Migration Pack (Gumroad):** [https://cojen.gumroad.com/l/wantwb](https://cojen.gumroad.com/l/wantwb)
 - **ZeroRail Edge Solo (`$29` once · `MIGRATE27` = `$18.85`):** [https://cojen.gumroad.com/l/qiesnh/MIGRATE27](https://cojen.gumroad.com/l/qiesnh/MIGRATE27)
