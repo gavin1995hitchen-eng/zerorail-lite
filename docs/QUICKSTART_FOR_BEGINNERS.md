@@ -1,5 +1,7 @@
 # Quickstart for Beginners — ZeroRail Edge (10-Minute Setup)
 
+> **Scope note (`zerorail-lite` readers):** This guide documents deploying the **complete commercial ZeroRail Edge starter kit** (`worker/index.ts`, Gumroad/Polar webhooks, `/api/license/*`, `/api/ops/summary`, `npm test`, and `npm run deploy`). **MIT `zerorail-lite` does NOT include that deployable Worker** — it provides the standalone `crypto.ts` helpers, `migrations/0001_init.sql`, `scripts/import_lemonsqueezy.py`, `scripts/generate_es256_keypair.mjs`, and `examples/` client verifiers. Steps 1, 4, and 5 require either your own custom Worker or the paid [ZeroRail Edge kit](https://zerorail-demo.cojenapps.workers.dev).
+
 This plain-English guide walks you through deploying **ZeroRail Edge** on Cloudflare's free tier, wiring up **Gumroad** (no Stripe needed) or **Polar.sh**, migrating an existing **Lemon Squeezy** license CSV, and testing offline license verification — even if this is your first Cloudflare Worker project.
 
 > **Important honest note:** Automated tests confirm the covered flows work, not that a deployment is invulnerable. Before taking live payments, double-check your own secrets, webhook URLs, tax/refund settings, and formal compliance obligations (for example, ZeroRail Edge is not a SOC 2 or ISO 27001 certification).

@@ -1,5 +1,6 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
+  "$comment": "Reference template ONLY. zerorail-lite does NOT include a deployable Worker entrypoint (src/index.ts). Bring your own Worker using crypto.ts or use the commercial ZeroRail Edge starter kit.",
   "name": "zerorail-lite-example",
   "main": "src/index.ts",
   "compatibility_date": "2026-01-01",

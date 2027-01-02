@@ -9,7 +9,23 @@
 
 *37s walkthrough, onboarding clip & full 4m25s demo on [YouTube](https://youtu.be/fy87xRcDTU4) ([Lemon Squeezy Short](https://youtube.com/shorts/VbbHuRB0qBM)) and [zerorail-demo.cojenapps.workers.dev/videos.html](https://zerorail-demo.cojenapps.workers.dev/videos.html) — **`100.00/100`** on [Open Project Directory](https://unaveragetech.github.io/open-project-directory/project/zerorail-edge/) and **Catalog Signals: A · 76/100 Security & Sandbox** on [nologin.tools](https://nologin.tools/tool/zerorail-demo-cojenapps-workers-dev).*
 
-Free, zero-dependency MIT building blocks for migrating off **Lemon Squeezy** (shutting down **March 31, 2027**) to **Cloudflare Workers + D1 + Gumroad or Polar.sh** without Stripe.
+Free, zero-dependency MIT **building blocks** for migrating off **Lemon Squeezy** (shutting down **March 31, 2027**) to **Cloudflare Workers + D1 + Gumroad or Polar.sh** without Stripe.
+
+> **Important scope note:** This repository contains **reusable libraries, SQL schema, client verifiers, and the CSV migrator — NOT a complete deployable Cloudflare Worker.** It does not include `worker/index.ts`, webhook route handlers, `/api/license/deactivate`, or the interactive sandbox UI (those live in the commercial [ZeroRail Edge starter kit](https://zerorail-demo.cojenapps.workers.dev)).
+
+## Free (`zerorail-lite` MIT) vs Paid (`ZeroRail Edge`)
+
+| Capability | Free (`zerorail-lite` MIT) | Paid (`ZeroRail Edge` Solo / Team) |
+| --- | --- | --- |
+| Web Crypto HMAC & hash helpers (`crypto.ts`) | Included (MIT subset) | Included + full ES256 server lease signer |
+| Base D1 schema (`0001_init.sql`) | Included (MIT) | Included + zero-PII `daily_funnel` migration |
+| Lemon Squeezy CSV → hashed D1 SQL migrator | Included (Python CLI + [free browser wizard](https://zerorail-demo.cojenapps.workers.dev/tools/lemonsqueezy-to-d1.html)) | Included |
+| ES256 keypair script & JS/TS/Python offline verifiers | Included (MIT) | Included |
+| Complete deployable Worker router (`worker/index.ts`) | **Not included** (build your own) | **Included** (0 runtime deps) |
+| Gumroad Ping + Polar.sh Standard Webhooks handlers | **Not included** | **Included** (idempotent + refund race guard) |
+| Atomic D1 seat caps + `/api/license/deactivate` | **Not included** | **Included** (conditional SQL `UPDATE`) |
+| ES256 `/api/license/public-key` + 72h lease issuer | **Not included** | **Included** |
+| Guided sandbox UI + Vitest & pytest suites | **Not included** | **Included** (`14/14` Vitest + pytest) |
 
 ## What's included (MIT)
 
@@ -18,8 +34,8 @@ Free, zero-dependency MIT building blocks for migrating off **Lemon Squeezy** (s
 - `scripts/import_lemonsqueezy.py` — Zero-dep Python 3.10+ script converting Lemon Squeezy license export CSVs into pepper-hashed D1 SQL (**raw license keys are never written to SQL**).
 - `scripts/generate_es256_keypair.mjs` — Web Crypto ES256 (P-256) keypair generator for asymmetric offline lease signing (private key stays strictly on the server; public key ships in clients).
 - `examples/` — Standalone offline ES256 license verifier examples for JavaScript (`examples/javascript/verify_license.mjs`), TypeScript (`examples/typescript/zerorail-client.ts`), and Python (`examples/python/verify_license.py`).
-- `docs/QUICKSTART_FOR_BEGINNERS.md` — Step-by-step setup guide for first-time Cloudflare Workers + D1 developers.
-- `wrangler.jsonc.example` — Template Wrangler configuration with a placeholder D1 binding (`REPLACE_WITH_YOUR_D1_DATABASE_ID`).
+- `docs/QUICKSTART_FOR_BEGINNERS.md` — Reference deployment guide for the **commercial ZeroRail Edge starter kit** (or your own custom Worker using these helpers).
+- `wrangler.jsonc.example` — **Reference config template only** (`src/index.ts` is NOT included in this MIT repo; replace `REPLACE_WITH_YOUR_D1_DATABASE_ID` and supply your own Worker entrypoint, or deploy ZeroRail Edge).
 - `fixtures/sample_lemonsqueezy_licenses.csv` — Fictional `@example.com` sample export for testing.
 - `MIGRATING_FROM_LEMON_SQUEEZY.md` — Practical cutover checklist ahead of March 31, 2027.
 

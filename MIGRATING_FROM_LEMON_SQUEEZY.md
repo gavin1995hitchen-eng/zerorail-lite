@@ -33,4 +33,4 @@ This checklist walks through moving a one-time license or micro-SaaS tool to **C
 3. Verify `GET /api/ops/summary` returns **`401`** without token and **`200`** with `Bearer OPS_ADMIN_TOKEN`.
 4. Issue one test refund and confirm `/api/license/validate` immediately returns **`403`**.
 
-*(Note: General technical migration guide, not legal or tax advice.)*
+*(Note: Routes such as `/api/webhooks/gumroad`, `/api/webhooks/polar`, `/api/test-checkout/simulate`, and `/api/ops/summary` belong to your custom Worker or the paid ZeroRail Edge starter kit — MIT `zerorail-lite` provides the standalone helpers, SQL schema, migrator, and client verifiers only. General technical migration guide, not legal or tax advice.)*
