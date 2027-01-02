@@ -7,7 +7,7 @@
 
 [![Watch 37s ZeroRail Edge Walkthrough](https://zerorail-demo.cojenapps.workers.dev/media/zerorail-poster.png)](https://zerorail-demo.cojenapps.workers.dev/videos.html)
 
-*37s walkthrough, onboarding clip & full 4m24s demo on [zerorail-demo.cojenapps.workers.dev/videos.html](https://zerorail-demo.cojenapps.workers.dev/videos.html) (verified **Catalog Signals: A · 76/100 Security & Sandbox** on [nologin.tools](https://nologin.tools/tool/zerorail-demo-cojenapps-workers-dev)).*
+*37s walkthrough, onboarding clip & full 4m25s demo on [YouTube](https://youtu.be/fy87xRcDTU4) ([Lemon Squeezy Short](https://youtube.com/shorts/VbbHuRB0qBM)) and [zerorail-demo.cojenapps.workers.dev/videos.html](https://zerorail-demo.cojenapps.workers.dev/videos.html) — **`100.00/100`** on [Open Project Directory](https://unaveragetech.github.io/open-project-directory/project/zerorail-edge/) and **Catalog Signals: A · 76/100 Security & Sandbox** on [nologin.tools](https://nologin.tools/tool/zerorail-demo-cojenapps-workers-dev).*
 
 Free, zero-dependency MIT building blocks for migrating off **Lemon Squeezy** (shutting down **March 31, 2027**) to **Cloudflare Workers + D1 + Gumroad or Polar.sh** without Stripe.
 
@@ -39,7 +39,7 @@ LICENSE_HASH_PEPPER="your-prod-pepper" \
 Want the complete plug-and-play Cloudflare Worker API (Gumroad Ping webhook + verify API, Polar.sh Standard Webhooks, atomic seat caps, `/api/license/deactivate`, zero-PII ops admin endpoint, interactive sandbox UI, and Vitest test suite)?
 
 - **Free Zero-Upload Browser Converter (Lemon Squeezy CSV → D1 SQL):** [https://zerorail-demo.cojenapps.workers.dev/tools/lemonsqueezy-to-d1.html](https://zerorail-demo.cojenapps.workers.dev/tools/lemonsqueezy-to-d1.html)
-- **Video Walkthrough Hub (37s trailer + full demo + shorts):** [https://zerorail-demo.cojenapps.workers.dev/videos.html](https://zerorail-demo.cojenapps.workers.dev/videos.html)
+- **Video Walkthrough Hub (37s trailer + full demo + shorts):** [https://zerorail-demo.cojenapps.workers.dev/videos.html](https://zerorail-demo.cojenapps.workers.dev/videos.html) · YouTube: [4:25 Full Walkthrough](https://youtu.be/fy87xRcDTU4) · [Lemon Squeezy Short](https://youtube.com/shorts/VbbHuRB0qBM)
 - **SDK & ES256 Offline Verification Docs:** [https://zerorail-demo.cojenapps.workers.dev/docs/sdk-integration.html](https://zerorail-demo.cojenapps.workers.dev/docs/sdk-integration.html)
 - **Lemon Squeezy Migration Guide:** [https://zerorail-demo.cojenapps.workers.dev/solutions/lemon-squeezy-migration.html](https://zerorail-demo.cojenapps.workers.dev/solutions/lemon-squeezy-migration.html)
 - **Keygen.sh Alternative on Cloudflare D1:** [https://zerorail-demo.cojenapps.workers.dev/guides/keygen-sh-alternative-cloudflare-d1.html](https://zerorail-demo.cojenapps.workers.dev/guides/keygen-sh-alternative-cloudflare-d1.html)
